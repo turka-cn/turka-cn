@@ -1,8 +1,8 @@
 <a href="#" target="_blank">
-    <img style="border-radius: 15px;" src="https://upload-cdn.turka.cn/pictures/IMG_20231216_174036-1.png?imageMogr2/rquality/50/crop/1280x720/gravity/center" />
+    <img style="border-radius: 15px;" src="https://upload-cdn.turka.cn/pictures/%E6%B6%82%E5%8D%A1%E7%9A%84%E9%AA%91%E9%AA%91%E8%99%AB%E8%99%AB%E7%89%B9%E6%94%BB%E9%98%9F%EF%BC%9F.png_min1980p.gif" />
 </a>
 
-<p align="right"><i>——摄于 2023.12.16 广州市儿童公园，<b>涂卡本兽</b>（右）</i></p>
+<p align="right"><i>——摄于 2024.06.02 广州市融创乐园</i></p>
 
 <h2 align="center">✨ 你好哇，我叫涂卡！ 😺</h2>
 
@@ -16,4 +16,4 @@
 
 <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs?username=turka-cn&hide_title=true&hide_border=true&langs_count=6&card_width=280" />
 
-> 我叫“涂卡”（Turka），是一只从邮箱突变成的小猫~
+> 我叫“涂卡”（Turka），是一只从邮箱突变成的小猫，喜欢骑卡通雕像嘿嘿（看见那种卡通的小雕像有点忍不住啦，有点奇幻的感觉捏（๑≧▽≦๑）
