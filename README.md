@@ -14,6 +14,7 @@
     <img src="https://img.shields.io/badge/Bilibili-涂卡--Turka-fc8bab?style=for-the-badge" />
 </a>
 
+<img align="left" style="height: 80px" src="https://line-24.sakura.ne.jp/line/stamp/outline/a1919078-0.png" />
 <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs?username=turka-cn&hide_title=true&hide_border=true&langs_count=6&card_width=280" />
 
 > 我叫“涂卡”（Turka），是一只从邮箱突变成的小猫，喜欢骑卡通雕像嘿嘿（看见那种卡通的小雕像有点忍不住啦，有点奇幻的感觉捏（๑≧▽≦๑）
